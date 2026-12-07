@@ -6,8 +6,8 @@ export const MAX_POINTS = 10;
 // COMPANY QR shown in the support / dislike popup. Paying is optional and is NOT checked
 // by the website: points are counted whether or not the fan pays.
 // Put your business UPI ID here (from your bank or UPI app), e.g. "yourbusiness@okhdfcbank".
-export const PLATFORM_UPI = "platform@upi";
-export const PLATFORM_NAME = "Swipe to Support";
+export const PLATFORM_UPI = "6280182692@upi";
+export const PLATFORM_NAME = "rateme";
 // Or use your own QR image instead: save it as public/company-qr.png and set this to "/company-qr.png".
 export const PLATFORM_QR_IMAGE: string | null = null;
 
